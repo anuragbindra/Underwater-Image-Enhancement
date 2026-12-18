@@ -1,4 +1,4 @@
-# Underwater Video Enhancement Using AI
+# Underwater Image Enhancement Using AI
 
 ## Overview
 Deep learning-based underwater video enhancement
